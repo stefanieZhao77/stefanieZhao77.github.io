@@ -44,7 +44,29 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/repositories/";
           },
-        },{id: "post-codex-沙箱详解-ai-能做什么-权限由谁决定",
+        },{id: "post-ai-agent团队更聪明-为什么你的工作反而可能更难",
+      
+        title: "AI Agent团队更聪明，为什么你的工作反而可能更难",
+      
+      description: "假设你负责一个软件项目。以前，两个版本撞了排期，团队成员会来问你先做哪个。如果现在，你的团队可以自主查清依赖、拆好任务，还给了你两套方案。然后问你，要不要为了按时上线，放弃对一部分老用户的兼容？",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/blog/2026/smarter-ai-agent-teams-harder-decisions/";
+        
+      },
+    },{id: "post-ai-agent-teams-are-getting-smarter-why-might-your-work-get-harder",
+      
+        title: "AI Agent Teams Are Getting Smarter. Why Might Your Work Get Harder?",
+      
+      description: "Imagine you are responsible for a software project. In the past, when two releases competed for the same slot in the schedule, team members would ask you which to do first. Now imagine your team can independently work out the dependencies, break down the tasks, and give you two options. Then they ask whether, to launch on time, you are willing to give up compatibility for some existing users.",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/blog/2026/smarter-ai-agent-teams-harder-decisions-en/";
+        
+      },
+    },{id: "post-codex-沙箱详解-ai-能做什么-权限由谁决定",
       
         title: "Codex 沙箱详解：AI 能做什么，权限由谁决定？",
       
