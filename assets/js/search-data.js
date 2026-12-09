@@ -44,7 +44,29 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/repositories/";
           },
-        },{id: "post-ai-agent团队更聪明-为什么你的工作反而可能更难",
+        },{id: "post-chat-和-codex-额度合到一起后-我把-dots-接进了-slack",
+      
+        title: "Chat 和 Codex 额度合到一起后，我把 Dots 接进了 Slack",
+      
+      description: "12月1日开始ChatGPT中chat和codex的额度合并到一起了，但是Dots现在还是没有走额度的，所以我就想怎么能把Dots最大化地利用起来。",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/blog/2026/connecting-dots-to-slack/";
+        
+      },
+    },{id: "post-after-chat-and-codex-started-sharing-an-allowance-i-connected-my-dot-to-slack",
+      
+        title: "After Chat and Codex Started Sharing an Allowance, I Connected My Dot to...",
+      
+      description: "Starting December 1, the allowances for Chat and Codex in ChatGPT were combined, but Dots still don&#39;t count against the allowance, so I started thinking about how to make the most of Dots.",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/blog/2026/connecting-dots-to-slack-en/";
+        
+      },
+    },{id: "post-ai-agent团队更聪明-为什么你的工作反而可能更难",
       
         title: "AI Agent团队更聪明，为什么你的工作反而可能更难",
       
