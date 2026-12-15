@@ -44,7 +44,29 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/repositories/";
           },
-        },{id: "post-chat-和-codex-额度合到一起后-我把-dots-接进了-slack",
+        },{id: "post-我不想再挨个点开-agent-于是给-paseo-做了个工作台",
+      
+        title: "我不想再挨个点开 Agent，于是给 Paseo 做了个工作台",
+      
+      description: "我每天会开好几个 Agent。有的在写代码，有的在查资料，还有的是我点进去跟它聊，聊到一半发现，这事可以让它接着做。",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/blog/2026/paseo-agent-workbench/";
+        
+      },
+    },{id: "post-i-got-tired-of-opening-agents-one-by-one-so-i-built-a-workbench-for-paseo",
+      
+        title: "I Got Tired of Opening Agents One by One, So I Built a...",
+      
+      description: "Every day I have several Agents running. Some are writing code, some are researching, and with others I open a conversation and talk until I realize: this is something I can let it keep working on.",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/blog/2026/paseo-agent-workbench-en/";
+        
+      },
+    },{id: "post-chat-和-codex-额度合到一起后-我把-dots-接进了-slack",
       
         title: "Chat 和 Codex 额度合到一起后，我把 Dots 接进了 Slack",
       
