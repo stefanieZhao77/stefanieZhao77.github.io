@@ -30,7 +30,7 @@ latest_posts:
     <h1 class="greeting">Hello, World! 👋</h1>
     <div class="intro">
       <p>
-        I'm Wanqi Zhao, CEO of <strong><a href="https://www.xzxytech.top/zh" target="_blank">香知香遇科技（上海）有限责任公司 (Xiang Zhi Xiang Yu Technology)</a></strong>, where we are building an AI-powered intelligent fragrance formulation system that bridges cutting-edge AI with the centuries-old art of perfumery. I am also a PhD candidate at TU Dresden working at the intersection of software engineering and robotics, passionate about bringing modern technologies like ML and LLMs to traditional manufacturing. Before my PhD, I spent 5 years as a full-stack software engineer in the industry.
+        I'm Wanqi Zhao, CEO of <strong><a href="https://www.xzxytech.top/zh" target="_blank">香知香遇科技（上海）有限责任公司 (Xiang Zhi Xiang Yu Technology)</a></strong>, where we are building an AI-powered intelligent fragrance formulation system that bridges cutting-edge AI with the centuries-old art of perfumery. I earned my Dr.-Ing. in Computer Science from TU Dresden, where my doctoral research focused on software engineering and robotic assembly. Before my PhD, I spent 5 years as a full-stack software engineer in the industry.
       </p>
     </div>
   </section>
